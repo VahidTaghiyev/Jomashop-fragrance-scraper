@@ -1,135 +1,170 @@
 {
-  "count": 86,
+  "count": 56,
   "products": [
     {
-      "sku": "FA-FRENCH-AVENUE-LIQUID-S",
+      "sku": "ARMAF-CLUB-DE-NUIT-INTENSE-S",
+      "brand": "ARMAF",
+      "name": "Club De Nuit Intense",
+      "variant": "Standard",
+      "type": "EDT",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 95.0,
+        "discount_pct": 0.72,
+        "sale_price": 26.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 26.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "RAYHAAN-OBSIDIAN-S",
+      "brand": "RAYHAAN",
+      "name": "Obsidian",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": null,
+        "discount_pct": 0.25,
+        "sale_price": 39.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 29.99,
+        "final_price": 29.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "ARABIYAT-MARWA-S",
+      "brand": "ARABIYAT PRESTIGE",
+      "name": "Marwa",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 70.0,
+        "discount_pct": 0.5,
+        "sale_price": 44.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 34.99,
+        "final_price": 34.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MAISON-A-REGENT-ROYAL-S",
+      "brand": "MAISON ASRAR",
+      "name": "Regent Royal",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 55.0,
+        "discount_pct": 0.27,
+        "sale_price": 49.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 39.99,
+        "final_price": 39.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "RASASI-HAWAS-ICE-EAU-DE-PERFUME-S",
+      "brand": "RASASI",
+      "name": "Hawas Ice Eau De Perfume",
+      "variant": "Standard",
+      "type": null,
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 138.0,
+        "discount_pct": 0.68,
+        "sale_price": 43.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 43.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MAISON-A-VANGUARD-S",
+      "brand": "MAISON ASRAR",
+      "name": "Vanguard",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 60.0,
+        "discount_pct": 0.25,
+        "sale_price": 54.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 44.99,
+        "final_price": 44.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MAISON-A-LEGACY-S",
+      "brand": "MAISON ASRAR",
+      "name": "Legacy",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 60.0,
+        "discount_pct": 0.25,
+        "sale_price": 54.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 44.99,
+        "final_price": 44.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "FRAGRANC-LIQUID-BRUN-LIMITED-EDITION-S",
+      "brand": "FRAGRANCE WORLD",
+      "name": "Liquid Brun Limited Edition",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 120.0,
+        "discount_pct": 0.63,
+        "sale_price": 69.99,
+        "coupon": "$25.00 coupon",
+        "price_after_coupon": 44.99,
+        "final_price": 44.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "FRENCH-A-FRENCH-AVENUE-LIQUID-BRUN-S",
       "brand": "FRENCH AVENUE",
       "name": "French Avenue Liquid Brun",
       "variant": "Standard",
       "type": "EDP",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
         "retail_price": 80.0,
-        "discount_pct": 0.68,
-        "sale_price": 35.99,
-        "coupon": "$10.00 coupon",
-        "price_after_coupon": 25.99,
-        "final_price": 25.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VULCAN-FEU-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Vulcan Feu",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.5,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AETHER-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Aether",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.47,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AMBER-EMPIRE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Amber Empire",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.47,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PLATINE-BLANC-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Platine Blanc",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 95.0,
-        "discount_pct": 0.53,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-FROSTBITE-AROMATIX-X-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Frostbite Aromatix X",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 59.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 59.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-OBSIDIAN-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Obsidian",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 36.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 36.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ATLANTIS-EXTRAIT-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Atlantis Extrait",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.33,
+        "discount_pct": 0.38,
         "sale_price": 49.99,
         "coupon": null,
         "price_after_coupon": null,
@@ -138,1330 +173,897 @@
       "is_tester": false
     },
     {
-      "sku": "FA-SAFARI-BREEZE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Safari Breeze",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ZENITH-BLUE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Zenith Blue",
+      "sku": "AFNAN-SUPREMACY-COLLECTOR-S-EDITIO-S",
+      "brand": "AFNAN",
+      "name": "Supremacy Collector's Edition",
       "variant": "Standard",
       "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.52,
-        "sale_price": 35.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 35.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-RAVINE-ICE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Ravine Ice",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.89,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.89
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ROYAL-BLEND-SEQUOIA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Royal Blend Sequoia",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.33,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-NOMAD-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Nomad",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 45.0,
-        "discount_pct": 0.24,
-        "sale_price": 34.0,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.0
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-THUNDER-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Thunder",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 29.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-MARMARA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Marmara",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-FIERTE-LUNA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Fierte Luna",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-RAVINE-GINGER-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Ravine Ginger",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.89,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.89
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VENENO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Veneno",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.31,
-        "sale_price": 54.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 54.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GROW-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Grow",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.43,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ZENITH-VANILLA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Zenith Vanilla",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-IRIDA-EXTRAIT-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Irida Extrait",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.53,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VULCAN-BAIE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Vulcan Baie",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.44,
-        "sale_price": 41.95,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 41.95
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-COCONUT-LECHE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Coconut Leche",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 31.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 31.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PINNACE-WHITE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Pinnace White",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 95.0,
-        "discount_pct": 0.59,
-        "sale_price": 38.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 38.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VENENO-BIANCO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Veneno Bianco",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.44,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-NABATIEH-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Nabatieh",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.5,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-EXOTIC-ROSE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Exotic Rose",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.68,
-        "sale_price": 25.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 25.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-FRAGRANCE-WORLD-UNIS-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Fragrance World Unisex Vulcan Sable",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.39,
-        "sale_price": 48.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 48.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VENENO-SCARLET-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Veneno Scarlet",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.51,
-        "sale_price": 52.79,
-        "coupon": "30% coupon",
-        "price_after_coupon": 36.95,
-        "final_price": 36.95
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-FIRESTORM-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Firestorm",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.0,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.0
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-NECTARE-EXTRADOSE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Nectare Extradose",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.5,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AN-EQUESTRIAN-SERIES-S",
-      "brand": "FRENCH AVENUE",
-      "name": "An Equestrian Series Pierce",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.49,
-        "sale_price": 35.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 35.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AN-EQUESTRIAN-SERIES-S",
-      "brand": "FRENCH AVENUE",
-      "name": "An Equestrian Series Haydan",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.43,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-CHAOS-EXTRAIT-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Chaos Extrait",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.48,
-        "sale_price": 38.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 38.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ZENITH-TOBACCO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Zenith Tobacco",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 35.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 35.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ECLAIR-AFFAIR-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Eclair Affair",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": 0.3,
-        "sale_price": 39.99,
-        "coupon": "30% coupon",
-        "price_after_coupon": 27.99,
-        "final_price": 27.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-VENUS-DE-MILO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Venus De Milo",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 95.0,
-        "discount_pct": 0.63,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-BLACK-AFGANO-NEW-EDI-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Black Afgano New Edition",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 24.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 24.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AMBER-SAFFRON-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Amber Saffron",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 120.0,
-        "discount_pct": 0.61,
-        "sale_price": 46.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 46.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-C-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Capricon",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-L-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Leo",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-8TH-WONDER-S",
-      "brand": "FRENCH AVENUE",
-      "name": "8Th Wonder",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.0,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.0
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SOLITAIRE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Solitaire",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SHMALLOW-FLUFF-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Sh'mallow Fluff",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 61.0,
-        "discount_pct": 0.48,
-        "sale_price": 45.7,
-        "coupon": "30% coupon",
-        "price_after_coupon": 31.99,
-        "final_price": 31.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-WESTERN-SHISHA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Western Shisha",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 65.0,
-        "discount_pct": 0.46,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-MIRAJ-EXCLUSIVE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Miraj Exclusive",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.47,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-AN-EQUESTRIAN-SERIES-S",
-      "brand": "FRENCH AVENUE",
-      "name": "An Equestrian Series Olena",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.49,
-        "sale_price": 35.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 35.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GRECIA-WHITE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Grecia White",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.4,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PARADOX-TRIBUTE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Paradox Tribute",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.5,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-A-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Aries",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ROYAL-BLEND-BOURBON-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Royal Blend Bourbon",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.57,
-        "sale_price": 29.95,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.95
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SULTRY-WOODS-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Sultry Woods",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.59,
-        "sale_price": 43.42,
-        "coupon": "30% coupon",
-        "price_after_coupon": 30.39,
-        "final_price": 30.39
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SAGITTARIUS-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Sagittarius",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-P-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Pisces",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-BLACK-KABUL-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Black Kabul",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 19.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 19.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-COSMIC-TONKA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Cosmic Tonka",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 61.0,
-        "discount_pct": 0.43,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PINNACE-NOIR-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Pinnace Noir",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.53,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-JADE-T",
-      "brand": "FRENCH AVENUE",
-      "name": "Jade",
-      "variant": "Tester",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
-      },
-      "is_tester": true
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-G-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Gemini",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-HYPNOTIC-GOLD-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Hypnotic Gold",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 61.0,
-        "discount_pct": 0.31,
-        "sale_price": 41.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 41.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-VIRGO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Virgo",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 37.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 37.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ROSES-DEMOTION-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Roses D'Emotion",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 70.0,
-        "discount_pct": 0.5,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-L-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Libra",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.44,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-A-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Aquarius",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.46,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-DIWANI-CAIRO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Diwani Cairo",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SULTRY-WOODS-T",
-      "brand": "FRENCH AVENUE",
-      "name": "Sultry Woods",
-      "variant": "Tester",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": true
-    },
-    {
-      "sku": "FA-ECLAIR-AFFAIR-T",
-      "brand": "FRENCH AVENUE",
-      "name": "Eclair Affair",
-      "variant": "Tester",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": true
-    },
-    {
-      "sku": "FA-COCONUT-LECHE-T",
-      "brand": "FRENCH AVENUE",
-      "name": "Coconut Leche",
-      "variant": "Tester",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
-      },
-      "is_tester": true
-    },
-    {
-      "sku": "FA-AMBER-SAFFRON-T",
-      "brand": "FRENCH AVENUE",
-      "name": "Amber Saffron",
-      "variant": "Tester",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 120.0,
-        "discount_pct": 0.63,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
-      },
-      "is_tester": true
-    },
-    {
-      "sku": "FA-COCOLATTE-LASSI-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Cocolatte Lassi",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 72.0,
-        "discount_pct": 0.51,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-RIPPLE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Ripple",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 29.95,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.95
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-DUSK-TILL-DAWN-GIFT--S",
-      "brand": "FRENCH AVENUE",
-      "name": "Dusk Till Dawn Gift Set Fragrances 6298042000735",
-      "variant": "Standard",
-      "type": null,
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 74.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 74.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-X-XANDAL-S",
-      "brand": "FRENCH AVENUE",
-      "name": "X Xandal",
-      "variant": "Standard",
-      "type": "EDP",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
         "retail_price": 95.0,
         "discount_pct": 0.42,
-        "sale_price": 54.99,
-        "coupon": null,
-        "price_after_coupon": null,
+        "sale_price": 64.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 54.99,
         "final_price": 54.99
       },
       "is_tester": false
     },
     {
-      "sku": "FA-ZENITH-DEEP-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Zenith Deep",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PARADIGM-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Paradigm",
-      "variant": "Standard",
-      "type": "Extrait de Parfum",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 29.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-PINNACE-ORYN-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Pinnace Oryn",
+      "sku": "DOLCE-GA-THE-ONE-MEN-S",
+      "brand": "DOLCE & GABBANA",
+      "name": "The One Men",
       "variant": "Standard",
       "type": "EDP",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": 80.0,
+        "retail_price": 195.0,
+        "discount_pct": 0.72,
+        "sale_price": 64.99,
+        "coupon": "$10.00 coupon",
+        "price_after_coupon": 54.99,
+        "final_price": 54.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "VERSACE-EROS-S",
+      "brand": "VERSACE",
+      "name": "Eros",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 130.0,
         "discount_pct": 0.5,
-        "sale_price": 39.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 39.99
+        "sale_price": 80.74,
+        "coupon": "20% coupon",
+        "price_after_coupon": 64.59,
+        "final_price": 64.59
       },
       "is_tester": false
     },
     {
-      "sku": "FA-OPUS-MAGNUM-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Opus Magnum",
+      "sku": "AZZARO-THE-MOST-WANTED-S",
+      "brand": "AZZARO",
+      "name": "The Most Wanted",
       "variant": "Standard",
       "type": "EDP",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 53.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 53.99
+        "retail_price": 135.0,
+        "discount_pct": 0.5,
+        "sale_price": 84.81,
+        "coupon": "20% coupon",
+        "price_after_coupon": 67.85,
+        "final_price": 67.85
       },
       "is_tester": false
     },
     {
-      "sku": "FA-GRECIA-ROSA-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Grecia Rosa",
+      "sku": "AZZARO-THE-MOST-WANTED-PARFUM-S",
+      "brand": "AZZARO",
+      "name": "The Most Wanted Parfum",
       "variant": "Standard",
-      "type": "Extrait de Parfum",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 34.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 34.99
+        "retail_price": 145.0,
+        "discount_pct": 0.52,
+        "sale_price": 87.49,
+        "coupon": "20% coupon",
+        "price_after_coupon": 69.99,
+        "final_price": 69.99
       },
       "is_tester": false
     },
     {
-      "sku": "FA-OPUS-GRANDE-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Opus Grande",
+      "sku": "MAISON-M-REPLICA-S",
+      "brand": "MAISON MARGIELA",
+      "name": "Replica",
+      "variant": "Standard",
+      "type": "EDT",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 165.0,
+        "discount_pct": 0.54,
+        "sale_price": 94.98,
+        "coupon": "20% coupon",
+        "price_after_coupon": 75.98,
+        "final_price": 75.98
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "VALENTIN-UOMO-BORN-IN-ROMA-CORAL-FANT-S",
+      "brand": "VALENTINO GARAVANI",
+      "name": "Uomo Born In Roma Coral Fantasy",
+      "variant": "Standard",
+      "type": "EDT",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 136.0,
+        "discount_pct": 0.34,
+        "sale_price": 112.8,
+        "coupon": "20% coupon",
+        "price_after_coupon": 90.24,
+        "final_price": 90.24
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MAISON-M-REPLICA-JAZZ-CLUB-S",
+      "brand": "MAISON MARGIELA",
+      "name": "Replica Jazz Club",
+      "variant": "Standard",
+      "type": "EDT",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 170.0,
+        "discount_pct": 0.47,
+        "sale_price": 112.8,
+        "coupon": "20% coupon",
+        "price_after_coupon": 90.24,
+        "final_price": 90.24
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "JEAN-PAU-LE-BEAU-PARADISE-GARDEN-S",
+      "brand": "JEAN PAUL GAULTIER",
+      "name": "Le Beau Paradise Garden",
       "variant": "Standard",
       "type": "EDP",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.33,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
+        "retail_price": 180.0,
+        "discount_pct": 0.49,
+        "sale_price": 115.09,
+        "coupon": "20% coupon",
+        "price_after_coupon": 92.07,
+        "final_price": 92.07
       },
       "is_tester": false
     },
     {
-      "sku": "FA-GENESIS-COLLECTION-T-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Taurus",
+      "sku": "PACO-RAB-INVICTUS-VICTORY-ELIXIR-PARF-S",
+      "brand": "PACO RABANNE",
+      "name": "Invictus Victory Elixir Parfum",
       "variant": "Standard",
-      "type": "EDP",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": 80.0,
+        "retail_price": 176.0,
+        "discount_pct": 0.47,
+        "sale_price": 116.24,
+        "coupon": "20% coupon",
+        "price_after_coupon": 92.99,
+        "final_price": 92.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "GIORGIO--EMPORIO-ARMANI-STRONGER-WITH-S",
+      "brand": "GIORGIO ARMANI",
+      "name": "Emporio Armani Stronger With You Intensely",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 130.0,
+        "discount_pct": 0.28,
+        "sale_price": 116.38,
+        "coupon": "20% coupon",
+        "price_after_coupon": 93.1,
+        "final_price": 93.1
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "JEAN-PAU-LE-MALE-LE-PARFUM-S",
+      "brand": "JEAN PAUL GAULTIER",
+      "name": "Le Male Le Parfum",
+      "variant": "Standard",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 146.0,
+        "discount_pct": 0.35,
+        "sale_price": 118.56,
+        "coupon": "20% coupon",
+        "price_after_coupon": 94.85,
+        "final_price": 94.85
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "YVES-SAI-MYSLF-S",
+      "brand": "YVES SAINT LAURENT",
+      "name": "Myslf",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 165.0,
+        "discount_pct": 0.39,
+        "sale_price": 124.98,
+        "coupon": "20% coupon",
+        "price_after_coupon": 99.98,
+        "final_price": 99.98
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "JEAN-PAU-LE-MALE-ELIXIR-PARFUM-S",
+      "brand": "JEAN PAUL GAULTIER",
+      "name": "Le Male Elixir Parfum",
+      "variant": "Standard",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 178.0,
         "discount_pct": 0.44,
-        "sale_price": 44.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 44.99
+        "sale_price": 124.98,
+        "coupon": "20% coupon",
+        "price_after_coupon": 99.98,
+        "final_price": 99.98
       },
       "is_tester": false
     },
     {
-      "sku": "FA-SULTAN-THE-FOUNDER-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Sultan The Founder",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.6,
-        "sale_price": 29.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-INEJ-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Inej",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 49.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 49.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-CHOCOLA-ADDICT-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Chocola Addict",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 75.0,
-        "discount_pct": 0.6,
-        "sale_price": 29.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 29.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-ZENITH-SANTAL-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Zenith Santal",
+      "sku": "TIZIANA--KIRKE-S",
+      "brand": "TIZIANA TERENZI",
+      "name": "Kirke",
       "variant": "Standard",
       "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
       "pricing": {
         "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-SCORPIO-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Scorpio",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": null,
-        "discount_pct": null,
-        "sale_price": 42.99,
-        "coupon": null,
-        "price_after_coupon": null,
-        "final_price": 42.99
-      },
-      "is_tester": false
-    },
-    {
-      "sku": "FA-GENESIS-COLLECTION-C-S",
-      "brand": "FRENCH AVENUE",
-      "name": "Genesis Collection Cancer",
-      "variant": "Standard",
-      "type": "EDP",
-      "pricing": {
-        "currency": "USD",
-        "retail_price": 80.0,
-        "discount_pct": 0.53,
-        "sale_price": 54.04,
+        "retail_price": 295.0,
+        "discount_pct": 0.66,
+        "sale_price": 142.83,
         "coupon": "30% coupon",
-        "price_after_coupon": 37.83,
-        "final_price": 37.83
+        "price_after_coupon": 99.98,
+        "final_price": 99.98
       },
       "is_tester": false
+    },
+    {
+      "sku": "YVES-SAI-Y-S",
+      "brand": "YVES SAINT LAURENT",
+      "name": "Y",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 165.0,
+        "discount_pct": 0.39,
+        "sale_price": 124.99,
+        "coupon": "20% coupon",
+        "price_after_coupon": 99.99,
+        "final_price": 99.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MONTALE-ARABIANS-TONKA-S",
+      "brand": "MONTALE",
+      "name": "Arabians Tonka",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 190.0,
+        "discount_pct": 0.47,
+        "sale_price": 99.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 99.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "TOM-FORD-EAU-D-OMBRE-LEATHER-S",
+      "brand": "TOM FORD",
+      "name": "Eau D'Ombre Leather",
+      "variant": "Standard",
+      "type": "EDT",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 200.0,
+        "discount_pct": 0.48,
+        "sale_price": 131.19,
+        "coupon": "20% coupon",
+        "price_after_coupon": 104.95,
+        "final_price": 104.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "VALENTIN-DONNA-BORN-IN-ROMA-S",
+      "brand": "VALENTINO GARAVANI",
+      "name": "Donna Born In Roma",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 180.0,
+        "discount_pct": 0.39,
+        "sale_price": 136.55,
+        "coupon": "20% coupon",
+        "price_after_coupon": 109.24,
+        "final_price": 109.24
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "VALENTIN-UOMO-BORN-IN-ROMA-INTENSE-S",
+      "brand": "VALENTINO GARAVANI",
+      "name": "Uomo Born In Roma Intense",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 160.0,
+        "discount_pct": 0.29,
+        "sale_price": 141.3,
+        "coupon": "20% coupon",
+        "price_after_coupon": 113.04,
+        "final_price": 113.04
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "PRADA-PARADIGME-S",
+      "brand": "PRADA",
+      "name": "Paradigme",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 170.0,
+        "discount_pct": 0.33,
+        "sale_price": 142.49,
+        "coupon": "20% coupon",
+        "price_after_coupon": 113.99,
+        "final_price": 113.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "TOM-FORD-NOIR-EXTREME-S",
+      "brand": "TOM FORD",
+      "name": "Noir Extreme",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 240.0,
+        "discount_pct": 0.5,
+        "sale_price": 148.69,
+        "coupon": "20% coupon",
+        "price_after_coupon": 118.95,
+        "final_price": 118.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "HUGO-BOS-BOTTLED-ABSOLU-PARFUM-INTENS-S",
+      "brand": "HUGO BOSS",
+      "name": "Bottled Absolu Parfum Intense",
+      "variant": "Standard",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 158.0,
+        "discount_pct": 0.24,
+        "sale_price": 119.89,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 119.89
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "YVES-SAI-MYSLF-LE-PARFUM-S",
+      "brand": "YVES SAINT LAURENT",
+      "name": "Myslf Le Parfum",
+      "variant": "Standard",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 196.0,
+        "discount_pct": 0.38,
+        "sale_price": 150.8,
+        "coupon": "20% coupon",
+        "price_after_coupon": 120.64,
+        "final_price": 120.64
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "YVES-SAI-LIBRE-INTENSE-S",
+      "brand": "YVES SAINT LAURENT",
+      "name": "Libre Intense",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 185.0,
+        "discount_pct": 0.32,
+        "sale_price": 157.61,
+        "coupon": "20% coupon",
+        "price_after_coupon": 126.09,
+        "final_price": 126.09
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "XERJOFF-ERBA-PURA-S",
+      "brand": "XERJOFF",
+      "name": "Erba Pura",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 275.0,
+        "discount_pct": 0.53,
+        "sale_price": 129.95,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 129.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "TOM-FORD-OUD-WOOD-S",
+      "brand": "TOM FORD",
+      "name": "Oud Wood",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 295.0,
+        "discount_pct": 0.48,
+        "sale_price": 192.98,
+        "coupon": "20% coupon",
+        "price_after_coupon": 154.38,
+        "final_price": 154.38
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "TOM-FORD-OMBRE-LEATHER-PARFUM-S",
+      "brand": "TOM FORD",
+      "name": "Ombre Leather Parfum",
+      "variant": "Standard",
+      "type": "Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 300.0,
+        "discount_pct": 0.45,
+        "sale_price": 206.19,
+        "coupon": "20% coupon",
+        "price_after_coupon": 164.95,
+        "final_price": 164.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "NISHANE-WULONG-CHA-S",
+      "brand": "NISHANE",
+      "name": "Wulong Cha",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 350.0,
+        "discount_pct": 0.51,
+        "sale_price": 169.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 169.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "DIPTYQUE-FLEUR-DE-PEAU-S",
+      "brand": "DIPTYQUE",
+      "name": "Fleur De Peau",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 260.0,
+        "discount_pct": 0.33,
+        "sale_price": 216.19,
+        "coupon": "20% coupon",
+        "price_after_coupon": 172.95,
+        "final_price": 172.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "NISHANE-HACIVAT-S",
+      "brand": "NISHANE",
+      "name": "Hacivat",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 395.0,
+        "discount_pct": 0.55,
+        "sale_price": 223.69,
+        "coupon": "20% coupon",
+        "price_after_coupon": 178.95,
+        "final_price": 178.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "XERJOFF-V-ERBA-PURA-S",
+      "brand": "XERJOFF",
+      "name": "V Erba Pura",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 390.0,
+        "discount_pct": 0.53,
+        "sale_price": 182.0,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 182.0
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "NISHANE-HUNDRED-SILENT-WAYS-S",
+      "brand": "NISHANE",
+      "name": "Hundred Silent Ways",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 380.0,
+        "discount_pct": 0.51,
+        "sale_price": 231.19,
+        "coupon": "20% coupon",
+        "price_after_coupon": 184.95,
+        "final_price": 184.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "XERJOFF-1861-NAXOS-S",
+      "brand": "XERJOFF",
+      "name": "1861 Naxos",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 290.0,
+        "discount_pct": 0.33,
+        "sale_price": 195.0,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 195.0
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "XERJOFF-TORINO21-S",
+      "brand": "XERJOFF",
+      "name": "Torino21",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 345.0,
+        "discount_pct": 0.41,
+        "sale_price": 205.0,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 205.0
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "BDK-PARF-IMPADIA-S",
+      "brand": "BDK PARFUMS",
+      "name": "Impadia",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 290.0,
+        "discount_pct": 0.25,
+        "sale_price": 217.5,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 217.5
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "BDK-PARF-GRIS-CHARNEL-S",
+      "brand": "BDK PARFUMS",
+      "name": "Gris Charnel",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 290.0,
+        "discount_pct": 0.25,
+        "sale_price": 217.5,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 217.5
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "DIOR-CHRISTIAN-DIOR-MEN-S-SAUVAGE-S",
+      "brand": "DIOR",
+      "name": "Christian Dior Men's Sauvage Elixir",
+      "variant": "Standard",
+      "type": null,
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": null,
+        "discount_pct": 0.3,
+        "sale_price": 311.77,
+        "coupon": "30% coupon",
+        "price_after_coupon": 218.24,
+        "final_price": 218.24
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "BYREDO-MOJAVE-GHOST-S",
+      "brand": "BYREDO",
+      "name": "Mojave Ghost",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 330.0,
+        "discount_pct": 0.34,
+        "sale_price": 273.43,
+        "coupon": "20% coupon",
+        "price_after_coupon": 218.74,
+        "final_price": 218.74
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "CREED-AVENTUS-S",
+      "brand": "CREED",
+      "name": "Aventus",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 380.0,
+        "discount_pct": 0.3,
+        "sale_price": 265.0,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 265.0
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "CREED-VIRGIN-ISLAND-WATER-S",
+      "brand": "CREED",
+      "name": "Virgin Island Water",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 490.0,
+        "discount_pct": 0.43,
+        "sale_price": 349.94,
+        "coupon": "20% coupon",
+        "price_after_coupon": 279.95,
+        "final_price": 279.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MIND-GAM-BLOCKADE-S",
+      "brand": "MIND GAMES",
+      "name": "Blockade",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 395.0,
+        "discount_pct": 0.24,
+        "sale_price": 299.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 299.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MIND-GAM-QUEENING-S",
+      "brand": "MIND GAMES",
+      "name": "Queening",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 395.0,
+        "discount_pct": 0.22,
+        "sale_price": 309.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 309.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "MIND-GAM-FRENCH-DEFENSE-S",
+      "brand": "MIND GAMES",
+      "name": "French Defense",
+      "variant": "Standard",
+      "type": "Extrait de Parfum",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 395.0,
+        "discount_pct": 0.22,
+        "sale_price": 309.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 309.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "CREED-WILD-VETIVER-S",
+      "brand": "CREED",
+      "name": "Wild Vetiver",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 510.0,
+        "discount_pct": 0.24,
+        "sale_price": 487.44,
+        "coupon": "20% coupon",
+        "price_after_coupon": 389.95,
+        "final_price": 389.95
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "CREED-ABSOLU-AVENTUS-S",
+      "brand": "CREED",
+      "name": "Absolu Aventus",
+      "variant": "Standard",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 610.0,
+        "discount_pct": 0.2,
+        "sale_price": 484.99,
+        "coupon": null,
+        "price_after_coupon": null,
+        "final_price": 484.99
+      },
+      "is_tester": false
+    },
+    {
+      "sku": "CREED-AVENTUS-T",
+      "brand": "CREED",
+      "name": "Aventus",
+      "variant": "Tester",
+      "type": "EDP",
+      "size": null,
+      "unit": null,
+      "pricing": {
+        "currency": "USD",
+        "retail_price": 460.0,
+        "discount_pct": 0.57,
+        "sale_price": 244.94,
+        "coupon": "20% coupon",
+        "price_after_coupon": 195.95,
+        "final_price": 195.95
+      },
+      "is_tester": true
     }
   ]
 }

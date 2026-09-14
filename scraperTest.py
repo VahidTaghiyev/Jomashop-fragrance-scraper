@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # coding: utf-8
-#This is Testing version of scraper that goes through pages and scraper
+# Jomashop fragrance scraper
+# Updated: bottle size / unit + size-aware duplicate handling
+
 from selenium.common.exceptions import (
     NoSuchElementException,
     TimeoutException,
@@ -21,7 +23,7 @@ import time
 # SETTINGS
 # ============================================================
 
-WEBSITE = "https://www.jomashop.com/collections/fragrances/French-Avenue-Fragrances~bWFudWZhY3R1cmVyfkZyZW5jaCUyMEF2ZW51ZQ"
+WEBSITE = "https://www.jomashop.com/giorgio-armani-fragrances.html"
 
 # True  = scrape only the first page (good for testing)
 # False = scrape all pages
@@ -53,6 +55,11 @@ driver = webdriver.Chrome(options=chrome_options)
 frag_brand = []
 frag_name = []
 frag_type = []
+
+# NEW: bottle size
+frag_size = []
+frag_unit = []
+
 frag_price = []
 frag_retail_price = []
 frag_discount = []
@@ -62,6 +69,7 @@ frag_top_notes = []
 frag_heart_notes = []
 frag_base_notes = []
 frag_tester = []
+
 
 # Used to prevent duplicate products
 seen_frags = set()
@@ -75,7 +83,7 @@ name_pattern = regex.compile(
     r"^(?:(Men's|Ladies|Unisex)\s+)?"
     r"(?:-\s*)?"
     r"([^/]+?)"
-    r"(?=\s?Spray\s?|\s*/|\s+by|\s+\(|\s+\d+\.\d+|"
+    r"(?=\s?Spray\s?|\s*/|\s+by|\s+\(|\s+\d+(?:\.\d+)?\s*(?:oz|fl\.?\s*oz|ml|mL|milliliters?|ounces?)|"
     r"\s+(?:Eau De Parfum|Eau De Cologne|Eau De Toilette|"
     r"Extrait De Parfum|EDP|EDT|EDC|Cologne)|$)|"
     r"\((m|u|w)\)",
@@ -85,6 +93,13 @@ name_pattern = regex.compile(
 type_pattern = regex.compile(
     r"(Eau De Parfum|Eau De Cologne|Eau De Toilette|"
     r"Extrait De Parfum|EDP|EDT|EDC|Cologne)",
+    regex.IGNORECASE
+)
+
+
+# NEW: bottle size pattern
+size_pattern = regex.compile(
+    r"(\d+(?:\.\d+)?)\s*(oz|fl\.?\s*oz|ml|mL|milliliters?|ounces?)",
     regex.IGNORECASE
 )
 
@@ -359,6 +374,8 @@ def save_csv():
         len(frag_brand),
         len(frag_name),
         len(frag_type),
+        len(frag_size),
+        len(frag_unit),
         len(frag_retail_price),
         len(frag_discount),
         len(frag_price),
@@ -371,6 +388,8 @@ def save_csv():
         frag_brand,
         frag_name,
         frag_type,
+        frag_size,
+        frag_unit,
         frag_retail_price,
         frag_discount,
         frag_price,
@@ -390,6 +409,8 @@ def save_csv():
         "BRAND": frag_brand,
         "NAME": frag_name,
         "TYPE": frag_type,
+        "SIZE": frag_size,
+        "UNIT": frag_unit,
         "RETAIL_PRICE": frag_retail_price,
         "DISCOUNT": frag_discount,
         "PRICE": frag_price,
@@ -521,11 +542,64 @@ def scrape_current_page(driver, page_number):
 
 
             # =================================================
+            # EXTRACT BOTTLE SIZE
+            # =================================================
+
+            size_match = regex.search(
+                size_pattern,
+                original_name
+            )
+
+            if size_match:
+
+                size = size_match.group(1).strip()
+
+                unit = (
+                    size_match.group(2)
+                    .strip()
+                    .lower()
+                )
+
+                # Normalize units
+                if unit in [
+                    "ml",
+                    "milliliter",
+                    "milliliters"
+                ]:
+
+                    unit = "ml"
+
+                elif unit in [
+                    "oz",
+                    "fl oz",
+                    "fl. oz",
+                    "ounce",
+                    "ounces"
+                ]:
+
+                    unit = "oz"
+
+            else:
+
+                size = ""
+                unit = ""
+
+
+            # =================================================
             # DUPLICATE CHECK
             # =================================================
 
+            # Size is now part of the unique key.
+            #
+            # Example:
+            #
+            # Acqua di Gio 2.5 oz
+            # Acqua di Gio 4.2 oz
+            #
+            # will be treated as different products.
+
             unique_id = (
-                f"{brand}|{original_name}"
+                f"{brand}|{original_name}|{size}|{unit}"
             ).strip().lower()
 
             if not unique_id or unique_id == "|":
@@ -592,6 +666,11 @@ def scrape_current_page(driver, page_number):
             frag_brand.append(brand)
             frag_name.append(cleaned_name)
             frag_type.append(fragrance_type)
+
+            # NEW
+            frag_size.append(size)
+            frag_unit.append(unit)
+
             frag_retail_price.append(retail_price)
             frag_discount.append(discount)
             frag_price.append(current_price)
