@@ -125,12 +125,33 @@ def get_image_url(element):
 
     try:
 
-        img = element.find_element(
-            By.XPATH,
-            ".//img"
-        )
+        # Target the default (pre-hover) image specifically
+        img = None
 
-        # Check normal/lazy-loading image attributes
+        # Primary: match on the "first" image class Jomashop uses
+        try:
+            img = element.find_element(
+                By.XPATH,
+                './/span[contains(@class, "productImageRatio")]'
+                '//img[contains(@class, "firstProductImg")]'
+            )
+        except NoSuchElementException:
+            pass
+
+        # Fallback: match on id ending in "-first"
+        if img is None:
+            try:
+                img = element.find_element(
+                    By.XPATH,
+                    './/img[contains(@id, "-first")]'
+                )
+            except NoSuchElementException:
+                pass
+
+        # Last resort: just grab the first <img> in the card
+        if img is None:
+            img = element.find_element(By.XPATH, ".//img")
+
         attributes = [
             "src",
             "data-src",
@@ -145,41 +166,22 @@ def get_image_url(element):
             url = img.get_attribute(attribute)
 
             if url and not url.startswith("data:"):
-
                 return url.strip()
 
-
-        # Some websites use srcset
         srcset = img.get_attribute("srcset")
 
         if srcset:
-
-            # Example:
-            # image-small.jpg 300w,
-            # image-large.jpg 800w
-
             sources = srcset.split(",")
-
             if sources:
-
                 largest_source = sources[-1].strip()
-
                 url = largest_source.split(" ")[0]
-
                 if url:
-
                     return url.strip()
 
-
-    except (
-        NoSuchElementException,
-        StaleElementReferenceException
-    ):
-
+    except (NoSuchElementException, StaleElementReferenceException):
         pass
 
     return ""
-
 
 # ============================================================
 # GET PRODUCT URL
@@ -1030,7 +1032,7 @@ try:
         "Waiting for page to load..."
     )
 
-    time.sleep(4)
+    time.sleep(6)
 
 
     # --------------------------------------------------------
